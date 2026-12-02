@@ -1,41 +1,41 @@
 {
   "files": [
     {
-      "bytes": 2985046,
+      "bytes": 2972876,
       "path": "data/public/counties.csv",
       "row_count": 3235,
-      "sha256": "bce6de9de487c9b29cb3d6928c2e69e3b3097141c3ef11d19e74c0a4b40b2321"
+      "sha256": "c8e0869cf5ca97c7b95aa977d868946ecc64d474915746a9e418f8d4fa2b980c"
     },
     {
-      "bytes": 11162073,
+      "bytes": 11160746,
       "path": "data/public/counties.json",
       "record_count": 3235,
-      "sha256": "211638975b65b8bfcefc843e521ec333996465fa4b26bd0fb7982cb354927258"
+      "sha256": "2eb552eadca5b07528e706087f70125980976a5385409553d46a07bb750e5180"
     },
     {
-      "bytes": 22516718,
+      "bytes": 22516703,
       "feature_count": 3109,
       "path": "data/public/county-map.geojson",
-      "sha256": "6af39243c469ca0d78f8654ace8f591cc4f8c27a6be97b9f80cbaf571109dc2c"
+      "sha256": "b7dfab8514dd5750be3f60fb68f86b1a82b623cb0dac39349070cf9844ca21cc"
     },
     {
-      "bytes": 8626,
+      "bytes": 8582,
       "path": "data/public/source_manifest.json",
       "record_count": 12,
-      "sha256": "b7322a7b91c1ab27e91205d2cc950626cb88c416e51c5d1b1c932eee01cc7cf2"
+      "sha256": "dca9c1229cdf2d62f11ef54b48b9426e72a054b7cbd269d6af9ab24ea3946ee3"
     },
     {
       "bytes": 19800,
       "path": "data/public/data_dictionary.csv",
       "row_count": 86,
-      "sha256": "de76a9c7f7a42c503abc16d662f099b65e45c257cffdf2ea337aab92c9c18428"
+      "sha256": "aa09dbf12bae4e2945d187189c30d017f7627076ea7014b7bcb589ee57f9ad57"
     },
     {
       "bytes": 33817,
       "path": "data/public/data_dictionary.json",
       "record_count": 86,
-      "sha256": "5865093d5b5681994694831506209b6afe9f9c355c4ae114ca7f5dc829e8da14"
+      "sha256": "dc467d88543b00c58ae8ad2fae4d3e3b8beda63cfd87e8efed153eef10fafb31"
     }
   ],
-  "generated_at": "2026-11-01T16:02:29Z"
+  "generated_at": "2026-12-02T06:54:12Z"
 }

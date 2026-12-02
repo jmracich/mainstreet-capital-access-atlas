@@ -410,16 +410,6 @@
     "used_in_signal": false
   },
   {
-    "category": "Local support ecosystem",
-    "column_name": "cdfi_count",
-    "description": "Certified CDFI count or presence signal aggregated to county when imported.",
-    "display_name": "CDFI count",
-    "nullable": true,
-    "source": "CDFI Fund manual import",
-    "unit": "Count",
-    "used_in_signal": true
-  },
-  {
     "category": "Housing pressure",
     "column_name": "two_bedroom_fmr",
     "description": "HUD two-bedroom fair-market rent when available.",
@@ -498,6 +488,16 @@
     "source": "SBA manual import",
     "unit": "Dollars",
     "used_in_signal": false
+  },
+  {
+    "category": "Local support ecosystem",
+    "column_name": "cdfi_count",
+    "description": "Certified CDFI count or presence signal aggregated to county when imported.",
+    "display_name": "CDFI count",
+    "nullable": true,
+    "source": "CDFI Fund manual import",
+    "unit": "Count",
+    "used_in_signal": true
   },
   {
     "category": "Derived rates",
